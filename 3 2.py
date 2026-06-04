@@ -1,0 +1,13 @@
+def sum_list(numbers):
+    total = 0
+
+    for num in numbers:
+        total += num
+
+    return total
+
+# Sample List
+sample_list = [8, 2, 3, 0, 7]
+
+# Output
+print(sum_list(sample_list))
